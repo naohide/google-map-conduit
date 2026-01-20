@@ -1,0 +1,332 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "pipeline_id": 1,
+        "name": "甲州街道 本線 - 高圧幹線",
+        "pipe_diameter_mm": 400,
+        "pipe_material": "Steel",
+        "pressure_class": "High",
+        "description": "Route 20 - Koshu Kaido main line"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [139.6880, 35.6785, 12.0],
+          [139.6920, 35.6790, 12.2],
+          [139.6960, 35.6795, 12.5],
+          [139.7000, 35.6800, 12.8],
+          [139.7040, 35.6805, 13.0],
+          [139.7080, 35.6810, 13.2],
+          [139.7120, 35.6815, 13.5],
+          [139.7160, 35.6820, 13.8],
+          [139.7200, 35.6825, 14.0]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "pipeline_id": 2,
+        "name": "明治通り 本線 - 高圧幹線",
+        "pipe_diameter_mm": 350,
+        "pipe_material": "Steel",
+        "pressure_class": "High",
+        "description": "Meiji-dori main line (north-south)"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [139.7020, 35.6950, 14.0],
+          [139.7025, 35.6920, 13.8],
+          [139.7030, 35.6890, 13.5],
+          [139.7035, 35.6860, 13.2],
+          [139.7040, 35.6830, 13.0],
+          [139.7045, 35.6800, 12.8],
+          [139.7050, 35.6770, 12.5],
+          [139.7055, 35.6740, 12.2],
+          [139.7060, 35.6710, 12.0]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "pipeline_id": 3,
+        "name": "新宿通り - 高圧幹線",
+        "pipe_diameter_mm": 300,
+        "pipe_material": "Steel",
+        "pressure_class": "High",
+        "description": "Shinjuku-dori (east-west through Shinjuku Station)"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [139.6850, 35.6920, 14.5],
+          [139.6890, 35.6915, 14.3],
+          [139.6930, 35.6910, 14.0],
+          [139.6970, 35.6905, 13.8],
+          [139.7010, 35.6900, 13.5],
+          [139.7050, 35.6895, 13.2],
+          [139.7090, 35.6890, 13.0],
+          [139.7130, 35.6885, 12.8],
+          [139.7170, 35.6880, 12.5]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "pipeline_id": 4,
+        "name": "青梅街道 - 中圧幹線",
+        "pipe_diameter_mm": 200,
+        "pipe_material": "Steel",
+        "pressure_class": "Medium",
+        "description": "Ome Kaido (northwest direction)"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [139.7010, 35.6900, 13.5],
+          [139.6980, 35.6920, 13.8],
+          [139.6950, 35.6940, 14.0],
+          [139.6920, 35.6960, 14.2],
+          [139.6890, 35.6980, 14.5],
+          [139.6860, 35.7000, 14.8],
+          [139.6830, 35.7020, 15.0]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "pipeline_id": 5,
+        "name": "靖国通り - 中圧幹線",
+        "pipe_diameter_mm": 180,
+        "pipe_material": "PE",
+        "pressure_class": "Medium",
+        "description": "Yasukuni-dori"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [139.6900, 35.6960, 14.5],
+          [139.6940, 35.6955, 14.2],
+          [139.6980, 35.6950, 14.0],
+          [139.7020, 35.6945, 13.8],
+          [139.7060, 35.6940, 13.5],
+          [139.7100, 35.6935, 13.2],
+          [139.7140, 35.6930, 13.0],
+          [139.7180, 35.6925, 12.8]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "pipeline_id": 6,
+        "name": "代々木駅前通り - 中圧支線",
+        "pipe_diameter_mm": 150,
+        "pipe_material": "PE",
+        "pressure_class": "Medium",
+        "description": "Yoyogi Station area branch"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [139.7020, 35.6830, 13.0],
+          [139.7000, 35.6825, 12.8],
+          [139.6980, 35.6820, 12.5],
+          [139.6960, 35.6815, 12.2],
+          [139.6940, 35.6810, 12.0]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "pipeline_id": 7,
+        "name": "西新宿一丁目 - 低圧配管A",
+        "pipe_diameter_mm": 80,
+        "pipe_material": "PE",
+        "pressure_class": "Low",
+        "description": "Nishi-Shinjuku 1-chome service line"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [139.6930, 35.6910, 14.0],
+          [139.6930, 35.6890, 13.5],
+          [139.6930, 35.6870, 13.0],
+          [139.6930, 35.6850, 12.5]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "pipeline_id": 8,
+        "name": "西新宿二丁目 - 低圧配管B",
+        "pipe_diameter_mm": 80,
+        "pipe_material": "PE",
+        "pressure_class": "Low",
+        "description": "Nishi-Shinjuku 2-chome service line"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [139.6890, 35.6920, 14.5],
+          [139.6890, 35.6900, 14.0],
+          [139.6890, 35.6880, 13.5],
+          [139.6890, 35.6860, 13.0]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "pipeline_id": 9,
+        "name": "歌舞伎町エリア - 低圧配管",
+        "pipe_diameter_mm": 60,
+        "pipe_material": "PVC",
+        "pressure_class": "Low",
+        "description": "Kabukicho area service line"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [139.7020, 35.6945, 13.8],
+          [139.7030, 35.6960, 14.0],
+          [139.7040, 35.6975, 14.2],
+          [139.7050, 35.6990, 14.5]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "pipeline_id": 10,
+        "name": "新宿御苑前 - 低圧配管",
+        "pipe_diameter_mm": 60,
+        "pipe_material": "PVC",
+        "pressure_class": "Low",
+        "description": "Shinjuku Gyoen-mae service line"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [139.7100, 35.6890, 13.0],
+          [139.7120, 35.6880, 12.8],
+          [139.7140, 35.6870, 12.5],
+          [139.7160, 35.6860, 12.2],
+          [139.7180, 35.6850, 12.0]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "pipeline_id": 11,
+        "name": "代々木公園東 - 低圧配管",
+        "pipe_diameter_mm": 50,
+        "pipe_material": "PVC",
+        "pressure_class": "Low",
+        "description": "East of Yoyogi Park service line"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [139.6960, 35.6815, 12.2],
+          [139.6960, 35.6795, 11.8],
+          [139.6960, 35.6775, 11.5],
+          [139.6960, 35.6755, 11.2]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "pipeline_id": 12,
+        "name": "新宿駅南口 - 中圧支線",
+        "pipe_diameter_mm": 120,
+        "pipe_material": "PE",
+        "pressure_class": "Medium",
+        "description": "Shinjuku Station South Exit branch"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [139.7000, 35.6870, 13.5],
+          [139.7020, 35.6860, 13.2],
+          [139.7040, 35.6850, 13.0],
+          [139.7060, 35.6840, 12.8],
+          [139.7080, 35.6830, 12.5]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "pipeline_id": 13,
+        "name": "西新宿高層ビル街 - 高圧幹線",
+        "pipe_diameter_mm": 250,
+        "pipe_material": "Steel",
+        "pressure_class": "High",
+        "description": "Nishi-Shinjuku skyscraper district main line"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [139.6880, 35.6940, 15.0],
+          [139.6870, 35.6920, 14.5],
+          [139.6860, 35.6900, 14.0],
+          [139.6850, 35.6880, 13.5],
+          [139.6840, 35.6860, 13.0]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "pipeline_id": 14,
+        "name": "初台駅周辺 - 低圧配管",
+        "pipe_diameter_mm": 50,
+        "pipe_material": "PVC",
+        "pressure_class": "Low",
+        "description": "Hatsudai Station area service line"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [139.6830, 35.6800, 12.0],
+          [139.6810, 35.6810, 12.2],
+          [139.6790, 35.6820, 12.5],
+          [139.6770, 35.6830, 12.8]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "pipeline_id": 15,
+        "name": "四谷方面 - 中圧幹線",
+        "pipe_diameter_mm": 160,
+        "pipe_material": "PE",
+        "pressure_class": "Medium",
+        "description": "Towards Yotsuya branch line"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [139.7170, 35.6880, 12.5],
+          [139.7210, 35.6875, 12.2],
+          [139.7250, 35.6870, 12.0],
+          [139.7290, 35.6865, 11.8],
+          [139.7330, 35.6860, 11.5]
+        ]
+      }
+    }
+  ]
+}
